@@ -22,13 +22,13 @@
     "enable_premium_features": true
   },
   "maintenance_mode": {
-    "enabled": false,
+    "enabled": true,
     "app_version": "",
     "message": "Reyikingtv is currently undergoing maintenance. Please check back soon!",
     "scheduled_end_time": ""
   },
   "trailer_mode": {
-    "enabled": false,
+    "enabled": true,
     "app_version": "",
     "message": "Full streaming is temporarily unavailable. Browse trailers and content while we work on improvements."
   },
