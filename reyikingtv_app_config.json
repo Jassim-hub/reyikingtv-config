@@ -1,0 +1,44 @@
+{
+  "latest_version": "1.0.3",
+  "latest_build_number": 3,
+  "force_update": false,
+  "update_message": "A new version of Reyikingtv is available with new features and improvements!",
+  "download_url": "https://play.google.com/store/apps/details?id=com.reyikingtv.reyikingtv",
+  "android_download_url": "https://play.google.com/store/apps/details?id=com.reyikingtv.reyikingtv",
+  "ios_download_url": "",
+  "release_notes": [
+    "Faster startup and smoother playback",
+    "Cast to Chromecast and Google TV",
+    "Picture-in-picture when you leave the app"
+  ],
+  "minimum_supported_version": "1.0.0",
+  "minimum_supported_build": 1,
+  "app_variant": {
+    "type": "streaming",
+    "app_name": "Reyikingtv",
+    "enable_movies": true,
+    "enable_series": true,
+    "enable_downloads": true,
+    "enable_premium_features": true
+  },
+  "maintenance_mode": {
+    "enabled": false,
+    "app_version": "",
+    "message": "Reyikingtv is currently undergoing maintenance. Please check back soon!",
+    "scheduled_end_time": ""
+  },
+  "trailer_mode": {
+    "enabled": false,
+    "app_version": "",
+    "message": "Full streaming is temporarily unavailable. Browse trailers and content while we work on improvements."
+  },
+  "feature_flags": {
+    "enable_chromecast": true,
+    "enable_social_sharing": true,
+    "enable_reviews": true,
+    "enable_watchlist": true,
+    "enable_continue_watching": true
+  },
+  "update_check_interval_hours": 24,
+  "last_updated": "2026-12-21T00:00:00Z"
+}
