@@ -28,7 +28,7 @@
     "scheduled_end_time": ""
   },
   "trailer_mode": {
-    "enabled": true,
+    "enabled": false,
     "app_version": "",
     "message": "Full streaming is temporarily unavailable. Browse trailers and content while we work on improvements."
   },
