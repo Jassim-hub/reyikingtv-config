@@ -22,7 +22,7 @@
     "enable_premium_features": true
   },
   "maintenance_mode": {
-    "enabled": true,
+    "enabled": false,
     "app_version": "",
     "message": "Reyikingtv is currently undergoing maintenance. Please check back soon!",
     "scheduled_end_time": ""
